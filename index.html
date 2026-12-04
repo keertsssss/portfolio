@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kandula Keerthi Swaroop — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Floating Minimal Controls -->
+  <div class="float-bar no-print">
+    <a href="#hero">Top</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <button type="button" onclick="window.print()">Print / PDF</button>
+  </div>
+
+  <!-- SLIDE 1: CREAM HERO COVER -->
+  <section id="hero" class="band band-cream hero-band">
+    <svg class="swirl swirl-hero" viewBox="0 0 360 440" fill="none" aria-hidden="true">
+      <path
+        d="M220 -20 C245 75, 195 165, 115 165 C45 165, 30 95, 95 75 C175 50, 265 135, 255 255 C245 355, 295 405, 340 445"
+        stroke="#9DCBB0" stroke-width="11" stroke-linecap="round" />
+    </svg>
+
+    <div class="wrap">
+      <div class="micro-bar">
+        <span>Portfolio</span>
+        <span>Electronics &amp; Communication</span>
+        <span>2026</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-kicker">CREATIVE</p>
+          <h1 class="hero-title"><span class="name-first">Kandula</span><span class="name-last">Keerthi Swaroop</span>
+          </h1>
+          <p class="hero-tagline">Always ready to build solutions for real-world problems.</p>
+          <div class="font-switcher no-print" id="fontSwitcher">
+            <button type="button" data-font="Charlotte" class="active">Charlotte</button>
+            <button type="button" data-font="Hattinand">Hattinand</button>
+          </div>
+
+          <div class="hero-meta-grid">
+            <div>
+              <h4>Contact:</h4>
+              <p>Kukatpally, Hyderabad</p>
+              <p><a href="tel:9346402964">9346402964</a></p>
+            </div>
+            <div>
+              <h4>Online:</h4>
+              <p><a href="mailto:kkeerthiswaroop@gmail.com">kkeerthiswaroop@gmail.com</a></p>
+              <p class="online-links">
+                <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a> &middot;
+                <a href="https://notion.so/" target="_blank" rel="noopener">Notion</a> &middot;
+                <a href="https://github.com/keertsssss" target="_blank" rel="noopener">GitHub</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <label class="portrait-frame" title="Click to upload your photo (or save as photo.jpeg in this folder)">
+          <img id="profilePhoto" src="photo.jpeg" alt="Kandula Keerthi Swaroop"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <span class="portrait-fallback" style="display:none;">
+            <span>KKS</span>
+            <small class="no-print">Click to add photo</small>
+          </span>
+          <input type="file" id="photoInput" accept="image/*" class="no-print" hidden>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: DARK CHARCOAL ABOUT -->
+  <section id="about" class="band band-dark">
+    <div class="wrap">
+      <div class="micro-bar micro-dark">
+        <span>About</span>
+        <span>Profile Summary</span>
+        <span>Hyderabad</span>
+      </div>
+
+      <div class="dark-about-grid">
+        <div>
+          <h2 class="display-dark">Portfolio</h2>
+          <p class="dark-lead">
+            I'm K. Keerthi, an Electronics and Communication major and engineering fresher with hands-on experience in
+            Digital Twin systems with predictive analysis, IoT, embedded systems, and full-stack web development.
+            Strongly interested in Artificial Intelligence, Neural Networks, Deep Learning, LLMs, and RAG.
+          </p>
+        </div>
+
+        <div class="dark-focus-box">
+          <div class="focus-row">
+            <div>
+              <span class="label-muted">AI Path</span>
+              <strong>AI, NN &amp; Deep Learning</strong>
+            </div>
+            <div>
+              <span class="label-muted">Simulation</span>
+              <strong>Digital Twin &amp; Predictive Analysis</strong>
+            </div>
+          </div>
+          <div class="focus-row">
+            <div>
+              <span class="label-muted">Learning</span>
+              <strong>LLMs &amp; RAG</strong>
+            </div>
+            <div>
+              <span class="label-muted">Languages</span>
+              <strong>Python, JavaScript, C</strong>
+            </div>
+          </div>
+          <p class="dark-sub">
+            Strong organizational, leadership, and problem-solving skills with the ability to learn quickly and adapt
+            to emerging technologies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: CREAM PROJECTS -->
+  <section id="projects" class="band band-cream">
+    <div class="wrap">
+      <div class="micro-bar">
+        <span>Selected Work</span>
+        <span>Engineering &amp; Simulation</span>
+        <span>Projects</span>
+      </div>
+
+      <h2 class="display-light">PROJECTS</h2>
+
+      <div class="project-grid">
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Domain</span><strong>AI &amp; Mobility</strong></div>
+            <div><span>Status</span><strong>Concept / In Progress</strong></div>
+          </div>
+          <h3>CrowdMove AI — Smart Crowd Intelligence &amp; Transport Deployment</h3>
+          <p>
+            Conceptualizing an AI-powered mobility platform using computer vision for crowd estimation, ML-based
+            transport demand forecasting, a real-time density &amp; pickup-zone map dashboard, and automated driver
+            deployment alerts.
+          </p>
+          <div class="proj-tags">
+            <span>Python</span><span>OpenCV</span><span>YOLO</span><span>Machine
+              Learning</span><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>Maps API</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Domain</span><strong>AI &amp; Healthcare</strong></div>
+            <div><span>Status</span><strong>Concept / Planned</strong></div>
+          </div>
+          <h3>BloodLine — AI-Powered Emergency Blood Assistance Platform</h3>
+          <p>
+            Conceptualizing an emergency blood assistance platform connecting patients, hospitals, licensed blood banks,
+            and nearby willing volunteers using location-based matching, real-time alerts, and AI-driven shortage
+            prediction &amp; request prioritization.
+          </p>
+          <div class="proj-tags">
+            <span>AI / ML</span><span>Location Matching</span><span>Real-Time Alerts</span><span>Shortage
+              Prediction</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Completed</span><strong>Nov 2026</strong></div>
+            <div><span>Repo</span><strong><a href="https://github.com/keertsssss/inventory-stock-managment-app"
+                  target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">GitHub ↗</a></strong>
+            </div>
+          </div>
+          <h3>Inventory Stock Management App</h3>
+          <p>
+            Built a full-stack stock register &amp; warehouse management web app with Issue/Return workflows, Daily
+            Reports, live stock reconciliation, Excel/CSV sync, and automated SKU &amp; rack categorization.
+          </p>
+          <div class="proj-tags">
+            <span>JavaScript</span><span>Node.js</span><span>SQLite</span><span>HTML/CSS</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Domain</span><strong>Simulation &amp; AI</strong></div>
+            <div><span>Completed</span><strong>Jan – Apr 2026</strong></div>
+          </div>
+          <h3>Digital Twin with Predictive Analysis</h3>
+          <p>
+            Designed and implemented a Digital Twin Simulator integrating real-time data, system modeling, and
+            predictive analysis to forecast behavior and support predictive maintenance and operational decision-making.
+          </p>
+          <div class="proj-tags">
+            <span>Digital Twin</span><span>Predictive Analysis</span><span>MATLAB</span><span>System Modeling</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Company</span><strong>Pragnatmika</strong></div>
+            <div><span>Period</span><strong>Mar–Jun 2025</strong></div>
+          </div>
+          <h3>Cloud Computing &amp; Arduino Automation</h3>
+          <p>
+            Worked with virtualized cloud environments, resource provisioning, and service models, alongside an
+            Arduino-based multi-sensor automation system for real-time monitoring and automated hardware responses.
+          </p>
+          <div class="proj-tags">
+            <span>Cloud</span><span>Virtualization</span><span>Arduino IDE</span><span>C</span><span>Sensors</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-meta">
+            <div><span>Type</span><strong>3rd Year Mini Project (Group)</strong></div>
+            <div><span>Completed</span><strong>2024</strong></div>
+          </div>
+          <h3>AI-Based Assistive Vision System for Visually Impaired People</h3>
+          <p>
+            Developed a camera-based assistive system that captures real-time environmental images, detects and
+            recognizes surrounding objects, and delivers spoken audio descriptions through earphones to support
+            independent navigation.
+          </p>
+          <div class="proj-tags">
+            <span>Python</span><span>OpenCV</span><span>Object Detection</span><span>Image
+              Processing</span><span>Text-to-Speech</span><span>Embedded Systems</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: DARK CHARCOAL EXPERIENCE & WORKSHOPS -->
+  <section id="experience" class="band band-dark">
+    <svg class="swirl swirl-dark" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+      <path
+        d="M180 -10 C220 75, 165 155, 95 145 C35 135, 35 65, 100 60 C175 55, 240 140, 215 245 C200 295, 235 320, 270 335"
+        stroke="#9DCBB0" stroke-width="11" stroke-linecap="round" />
+    </svg>
+
+    <div class="wrap">
+      <div class="micro-bar micro-dark">
+        <span>Experience</span>
+        <span>Internship &amp; Learning</span>
+        <span>2025</span>
+      </div>
+
+      <div class="exp-layout">
+        <div>
+          <h2 class="display-dark">Experience</h2>
+
+          <div class="exp-list">
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3><span style="color:#FB923C; font-size:21px; font-weight:800;">NOVUM Energy Infra Pvt. Ltd.</span> (Start-up) — Graduate Engineer
+                  Trainee (GET)</h3>
+                <span>Nov 2026 – Present</span>
+              </div>
+              <p>
+                Currently working as a Graduate Engineer Trainee, contributing to electrical &amp; panel operations and
+                building internal digital tools including the Inventory Stock Management App.
+              </p>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Pragnatmika — Cloud Computing &amp; Virtualization Intern</h3>
+                <span>Mar 2025 – Jun 2025</span>
+              </div>
+              <p>
+                Gained hands-on experience with cloud computing concepts including resource provisioning,
+                virtualization,
+                and cloud service models. Worked with virtual environments to understand on-demand computing and
+                scalable infrastructure.
+              </p>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Workshop — Prompt Engineering &amp; Growing AI / ML</h3>
+                <span>Workshop</span>
+              </div>
+              <p>
+                Attended workshop on Prompt Engineering and explored practical developments in AI and Machine Learning.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-id-wrap" aria-hidden="true">
+          <svg class="id-card-svg" viewBox="0 0 260 360" fill="none">
+            <!-- Sage Lanyard Ribbon -->
+            <path d="M104 0 C112 24, 120 42, 126 56 M156 0 C148 24, 140 42, 134 56" stroke="#9DCBB0" stroke-width="5"
+              stroke-linecap="round" />
+            <!-- Minimalist Clasp -->
+            <rect x="118" y="52" width="24" height="18" rx="5" fill="#16171A" stroke="#9DCBB0" stroke-width="2" />
+            <circle cx="130" cy="61" r="2.5" fill="#9DCBB0" />
+            <!-- Editorial Outlined Pass Card -->
+            <g transform="rotate(2.5 130 212)">
+              <!-- Soft Sage Back Card Offset -->
+              <rect x="34" y="82" width="204" height="260" rx="16" fill="#9DCBB0" opacity="0.18" />
+              <!-- Main Dark-Outlined Cream Pass -->
+              <rect x="26" y="74" width="204" height="260" rx="16" fill="#1d1f24" stroke="#9DCBB0" stroke-width="2" />
+              <!-- Top Slot -->
+              <rect x="108" y="88" width="40" height="7" rx="3.5" fill="#9DCBB0" opacity="0.65" />
+              <!-- Subtle Corner Dot Grid -->
+              <g fill="#9DCBB0" opacity="0.35">
+                <circle cx="192" cy="110" r="1.8" />
+                <circle cx="202" cy="110" r="1.8" />
+                <circle cx="212" cy="110" r="1.8" />
+                <circle cx="192" cy="120" r="1.8" />
+                <circle cx="202" cy="120" r="1.8" />
+                <circle cx="212" cy="120" r="1.8" />
+                <circle cx="192" cy="130" r="1.8" />
+                <circle cx="202" cy="130" r="1.8" />
+                <circle cx="212" cy="130" r="1.8" />
+              </g>
+              <!-- Monogram Badge -->
+              <circle cx="72" cy="148" r="28" fill="#F6F4EC" />
+              <text x="72" y="156" text-anchor="middle" fill="#16171A" font-size="22" font-weight="800"
+                font-family="Georgia, serif" font-style="italic">K</text>
+              <!-- Company Tag -->
+              <rect x="44" y="191" width="122" height="22" rx="11" fill="#EA580C" />
+              <text x="105" y="205.5" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" font-family="Inter, sans-serif" letter-spacing="0.8">NOVUM INFRA</text>
+              <!-- Name & Role -->
+              <text x="44" y="238" fill="#F6F4EC" font-size="14.5" font-weight="700"
+                font-family="Inter, sans-serif">Kandula Keerthi S.</text>
+              <text x="44" y="256" fill="#a1a4ab" font-size="10.5" font-weight="500" font-family="Inter, sans-serif">GET
+                · ECE · AI &amp; IoT</text>
+              <!-- Divider -->
+              <line x1="44" y1="274" x2="212" y2="274" stroke="#2c2e33" stroke-width="1.5" />
+              <!-- Bottom Pass Metadata -->
+              <text x="44" y="295" fill="#9DCBB0" font-size="9.5" font-weight="700" font-family="Inter, sans-serif"
+                letter-spacing="1">PASS · 2026</text>
+              <text x="44" y="312" fill="#a1a4ab" font-size="9.5" font-family="monospace">ID-GET-HYD-01</text>
+              <!-- Minimalist Wave Stamp -->
+              <path d="M168 302 C176 290, 188 290, 194 302 C200 314, 210 314, 214 302" stroke="#9DCBB0"
+                stroke-width="2.2" stroke-linecap="round" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: CREAM SKILLS, STRENGTHS & EDUCATION -->
+  <section id="skills" class="band band-cream">
+    <div class="wrap">
+      <div class="micro-bar">
+        <span>Capabilities</span>
+        <span>Technical &amp; Academic</span>
+        <span>Resume</span>
+      </div>
+
+      <div class="two-col-editorial">
+        <div>
+          <h2 class="display-light">SKILLS</h2>
+          <dl class="ed-skills">
+            <div>
+              <dt>Programming</dt>
+              <dd>Python, JavaScript, C, SQL, DSA (Data Structures &amp; Algorithms)</dd>
+            </div>
+            <div>
+              <dt>Data &amp; AI / ML</dt>
+              <dd>NumPy, OpenCV, Neural Networks (NN), Artificial Intelligence (AI), Object Detection, Pattern
+                Recognition,
+                Digital Image Processing, Text-to-Speech</dd>
+            </div>
+            <div>
+              <dt>Currently Learning</dt>
+              <dd>Deep Learning, LLMs (Large Language Models), RAG (Retrieval-Augmented Generation)</dd>
+            </div>
+            <div>
+              <dt>IoT &amp; Embedded</dt>
+              <dd>ESP32, Arduino IDE, MQTT, Adafruit IO, Sensor Integration</dd>
+            </div>
+            <div>
+              <dt>Simulation &amp; Cloud</dt>
+              <dd>Digital Twin with Predictive Analysis, MATLAB, System Modeling, ThingSpeak</dd>
+            </div>
+            <div>
+              <dt>Interests</dt>
+              <dd>AI &amp; Deep Learning, LLMs &amp; RAG, Prompt Engineering, Cloud Computing, Data Analysis, Business
+                Analysis, Designing</dd>
+            </div>
+            <div>
+              <dt>Strengths</dt>
+              <dd>Organization, Time Management, Leadership, Team Coordination, Communication, Problem-Solving</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div>
+          <h2 class="display-light">EDUCATION</h2>
+          <div class="edu-stack">
+            <div class="edu-row">
+              <h3>Methodist College of Engineering and Technology</h3>
+              <p>Hyderabad &middot; 2022–2026 &middot; <strong>CGPA 7.5</strong></p>
+            </div>
+            <div class="edu-row">
+              <h3>Sri Gayathri Junior College</h3>
+              <p>Hyderabad &middot; 2019–2021 &middot; <strong>Score 7.3</strong></p>
+            </div>
+            <div class="edu-row">
+              <h3>Sreenidhi's ViswaBharathi High School</h3>
+              <p>Hyderabad &middot; 2019 &middot; <strong>CGPA 9.2</strong></p>
+            </div>
+            <div class="edu-row">
+              <h3>Languages</h3>
+              <p>English</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 6: DARK FOOTER -->
+  <footer class="band band-dark footer-band">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <h2 class="display-dark footer-name"><span class="name-first">Kandula</span><span class="name-last">Keerthi
+              Swaroop</span></h2>
+        </div>
+        <div class="footer-links">
+          <a href="tel:9346402964">9346402964</a>
+          <a href="mailto:kkeerthiswaroop@gmail.com">kkeerthiswaroop@gmail.com</a>
+          <a href="https://github.com/keertsssss" target="_blank" rel="noopener">github.com/keertsssss</a>
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://notion.so/" target="_blank" rel="noopener">Notion</a>
+          <span>Kukatpally, Hyderabad</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const photoInput = document.getElementById('photoInput');
+    const profilePhoto = document.getElementById('profilePhoto');
+    if (photoInput && profilePhoto) {
+      const savedPhoto = localStorage.getItem('profilePhotoData');
+      if (savedPhoto) {
+        profilePhoto.src = savedPhoto;
+        profilePhoto.style.display = 'block';
+        profilePhoto.nextElementSibling.style.display = 'none';
+      }
+      photoInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try { localStorage.setItem('profilePhotoData', reader.result); } catch (_) { }
+          profilePhoto.src = reader.result;
+          profilePhoto.style.display = 'block';
+          profilePhoto.nextElementSibling.style.display = 'none';
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+    const fontSwitcher = document.getElementById('fontSwitcher');
+    const FONT_CONFIG = {
+      Charlotte: { size: 'clamp(64px, 7.8vw, 104px)', line: '1.08', gap: '0px' },
+      Hattinand: { size: 'clamp(42px, 5.4vw, 72px)', line: '1.15', gap: '26px' }
+    };
+    function setSigFont(name) {
+      const cfg = FONT_CONFIG[name] || FONT_CONFIG.Charlotte;
+      const safeName = FONT_CONFIG[name] ? name : 'Charlotte';
+      document.documentElement.style.setProperty('--sig-font', `"${safeName}", "Mea Culpa", cursive`);
+      document.documentElement.style.setProperty('--sig-size', cfg.size);
+      document.documentElement.style.setProperty('--sig-line', cfg.line);
+      document.documentElement.style.setProperty('--sig-gap', cfg.gap);
+      localStorage.setItem('sigFont', safeName);
+      if (fontSwitcher) {
+        fontSwitcher.querySelectorAll('button').forEach(b => {
+          b.classList.toggle('active', b.dataset.font === safeName);
+        });
+      }
+    }
+    const savedFont = localStorage.getItem('sigFont');
+    if (savedFont) setSigFont(savedFont);
+    if (fontSwitcher) {
+      fontSwitcher.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => setSigFont(btn.dataset.font));
+      });
+    }
+  </script>
+</body>
+
+</html>
